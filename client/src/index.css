@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-luxury-cream text-luxury-dark font-inter;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair tracking-wide;
+  }
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FCFBF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8C6239;
+}
+
+/* Micro-animations and utility classes */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #8C6239 0%, #D4AF37 50%, #B8977E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-btn-primary {
+  @apply bg-luxury-dark text-luxury-cream border border-luxury-dark px-6 py-2.5 transition-all duration-300 font-medium tracking-wider uppercase text-xs hover:bg-luxury-brown hover:border-luxury-brown active:scale-[0.98];
+}
+
+.luxury-btn-secondary {
+  @apply bg-transparent text-luxury-dark border border-luxury-dark px-6 py-2.5 transition-all duration-300 font-medium tracking-wider uppercase text-xs hover:bg-luxury-dark hover:text-luxury-cream active:scale-[0.98];
+}
+
+.luxury-btn-gold {
+  @apply bg-luxury-gold text-luxury-dark border border-luxury-gold px-6 py-2.5 transition-all duration-300 font-medium tracking-wider uppercase text-xs hover:bg-luxury-goldLight active:scale-[0.98];
+}
+
+.glassmorphism {
+  background: rgba(253, 253, 251, 0.75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom img {
+  transition: transform 0.7s ease-in-out;
+}
+
+.img-hover-zoom:hover img {
+  transform: scale(1.08);
+}
